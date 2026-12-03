@@ -1,0 +1,30 @@
+[
+  {
+    "name": "date-picker",
+    "version": "1.0.0",
+    "category": "input",
+    "maintainer": "rivera",
+    "source_branch": "dev/rivera"
+  },
+  {
+    "name": "progress-bar",
+    "version": "1.0.0",
+    "category": "display",
+    "maintainer": "lin",
+    "source_branch": "dev/lin"
+  },
+  {
+    "name": "toast-stack",
+    "version": "1.0.0",
+    "category": "display",
+    "maintainer": "okafor",
+    "source_branch": "dev/okafor"
+  },
+  {
+    "name": "tool-tip",
+    "version": "1.0.0",
+    "category": "display",
+    "maintainer": "novak",
+    "source_branch": "dev/novak"
+  }
+]
